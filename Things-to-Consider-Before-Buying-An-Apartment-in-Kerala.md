@@ -1,4 +1,4 @@
-Apartment projects in residential areas are emerging in all parts of **Kerala ** as now people prefer to buy apartments because of several reasons such as, amenities, increased security, and limited responsibility of maintenance.
+[Things to Consider Before Buying An Apartment in Kerala](http://www.tbpl.in/buying-an-apartment-kerala/)Apartment projects in residential areas are emerging in all parts of **Kerala ** as now people prefer to buy apartments because of several reasons such as, amenities, increased security, and limited responsibility of maintenance.
 It might be a convenient decision to [ buy apartments in Kerala especially in Thrissur](http://www.tbpl.in/), but there are a few important considerations that any buyer must think about before making an investment;
 
 #  1. The Reputation of the Builder
