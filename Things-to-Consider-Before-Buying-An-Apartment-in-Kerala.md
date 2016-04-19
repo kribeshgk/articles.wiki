@@ -19,9 +19,9 @@ One must check the official status of the property to examine all the Permission
 
 # 5. Price
 
-Price of an [apartment](http://www.tbpl.in/flats-apartments-villas-guruvayoor)depends on the location, cost of land, amenities provided, materials used and nature of the project. Negotiating doesn’t mean settling at a lower rate, it is all about getting all the significant information related to the deal on the table. You must also be aware of the price of projects in that area.
+Price of an [apartment](http://www.tbpl.in/flats-apartments-villas-guruvayoor) depends on the location, cost of land, amenities provided, materials used and nature of the project. Negotiating doesn’t mean settling at a lower rate, it is all about getting all the significant information related to the deal on the table. You must also be aware of the price of projects in that area.
  
-# ** [Also Read: Advantages of Apartment Living](http://www.tbpl.in/advantages-of-apartment-living/)**
+#  [Also Read: Advantages of Apartment Living](http://www.tbpl.in/advantages-of-apartment-living/)
   
 # 6. Location
 
