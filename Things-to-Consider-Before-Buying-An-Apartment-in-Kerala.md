@@ -1,4 +1,4 @@
-Apartment projects in residential areas are emerging in all parts of **Kerala **as now people prefer to buy apartments because of several reasons such as, amenities, increased security, and limited responsibility of maintenance.
+Apartment projects in residential areas are emerging in all parts of **Kerala ** as now people prefer to buy apartments because of several reasons such as, amenities, increased security, and limited responsibility of maintenance.
 It might be a convenient decision to [ buy apartments in Kerala especially in Thrissur](http://www.tbpl.in/), but there are a few important considerations that any buyer must think about before making an investment;
 
 #  1. The Reputation of the Builder
@@ -21,7 +21,7 @@ One must check the official status of the property to examine all the Permission
 
 Price of an [apartment](http://www.tbpl.in/flats-apartments-villas-guruvayoor)depends on the location, cost of land, amenities provided, materials used and nature of the project. Negotiating doesn’t mean settling at a lower rate, it is all about getting all the significant information related to the deal on the table. You must also be aware of the price of projects in that area.
  
- # [Also Read: Advantages of Apartment Living](http://www.tbpl.in/advantages-of-apartment-living/)
+# ** [Also Read: Advantages of Apartment Living](http://www.tbpl.in/advantages-of-apartment-living/)**
   
 # 6. Location
 
