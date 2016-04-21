@@ -54,4 +54,4 @@ Apartment living is quite affordable and brings you closer to people, improvisin
 
 ![security](http://www.tbpl.in/wp-content/uploads/2015/12/Security.jpg)
 
-**Thrissur Builders offers modernized living apartments in Thrissur and all our projects are designed on the concepts of trendy engineering designs and are the perfect homes that people dream of. ![contact us](http://www.tbpl.in/contact-us/) at www.tbpl.in or call +91 8111 923 444 for more details on our living spaces and get your’s booked!**
+**Thrissur Builders offers modernized living apartments in Thrissur and all our projects are designed on the concepts of trendy engineering designs and are the perfect homes that people dream of. [Contact us ](http://www.tbpl.in/contact-us/) at www.tbpl.in or call +91 8111 923 444 for more details on our living spaces and get your’s booked!**
