@@ -1,4 +1,4 @@
-Are you planning to buy a flat or an apartment? 
+****Are you planning to buy a flat or an apartment? 
 
 Great! Now that we are in the year 2016 buying an independent house is out of the question. It is better to think of buying a flat or an apartment.
 There are many Advantages of Apartment Living.  
@@ -21,7 +21,7 @@ Let us ignore the mythological facts and focus on what are the scientific aspect
 
 In India, the North-East direction is the farthest one from the sun. This means the South-West is closer to the sun and if you keep this area of your home open you are welcoming the sun's UV radiations.
 
-UV rays are they good? Of course not.
+**UV rays are they good? Of course not.**
 You do not want to fill your home with these dangerous UV rays.
 
 So, if you have been keeping your home's South-West door open, close it now and let us think of North-East.
@@ -34,7 +34,7 @@ As far as Indians are concerned Vastu Shastra is the science of architecture, a 
 
 It is something that we need to nurture and preserve in its best form to lead a happy life in our living spaces.
 
-Health, peace and prosperity are the three things that we all want in our homes.
+**Health, peace and prosperity are the three things that we all want in our homes.**
 
 Vastu Shastra is a science that takes into consideration the Solar Energy and Magnetic power of the Earth. 
 
@@ -44,13 +44,13 @@ We are not aware of these. But staying exposed to the sun's dangerous rays for a
 
 Have you ever heard elders or someone tell you that you need to sleep with your head facing the South or West?
 
-Why?
+**Why?**
 
 Because we know that our head is the North of our body and the feet is the South of our body. 
 
 We are aware of the fact that like poles attract and unlike poles repel. 
 
-So, what happens now?
+**So, what happens now?**
 
 Consider your body as a magnet.
 
