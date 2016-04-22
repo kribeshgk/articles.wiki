@@ -1,4 +1,4 @@
-**Are you planning to buy a flat or an apartment? **
+Are you planning to buy a flat or an apartment? 
 
 Great! Now that we are in the year 2016 buying an independent house is out of the question. It is better to think of buying a flat or an apartment.
 There are many Advantages of Apartment Living.  
