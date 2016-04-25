@@ -38,8 +38,9 @@ Unless you are on a tight budget, you can think of adding some extra decorations
 Check out whether the paint on or around your door is worn out. The brass on the doorknob needs to be examined.
 
 These are small things but tweaking them will give great value for your home.
+
 [Also Read: Things to Consider Before Buying An Apartment in Kerala](http://www.tbpl.in/buying-an-apartment-kerala/)
-Also Read: Things to Consider Before Buying An Apartment in Kerala
+
 
 If the paints are worn out, just get it painted so that it increases the appeal of your home.
 
