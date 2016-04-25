@@ -86,7 +86,7 @@ As always, the next thing that I am going to tell you is that everything has a p
 
 Here we will discuss the pros and cons of single page websites so that you can make a wise decision when you design a website:
 
-**➣ Pros of Single page Websites:**
+# **➣ Pros of Single page Websites:**
 #1. Mobile friendly:
 
 While we are in 2016, talking about mobile friendliness or mobile responsiveness is out of the question.
@@ -177,7 +177,7 @@ And, also, visitors do not have to worry about what are the kind of pages that t
 
 So, you can maintain consistency in your design throughout the website.
 
-**➣ Cons of a single page website:**
+# **➣ Cons of a single page website:**
 # #1. A lot of scrolling:
 
 It is not necessary that all people would like to scroll through like others. If it takes a lot of time for scrolling, visitors will never want to stay on your website and within a blink of the eye, they leave the site.
