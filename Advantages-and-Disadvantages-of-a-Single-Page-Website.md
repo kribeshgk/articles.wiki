@@ -24,7 +24,6 @@ Important components of a website:
 
 The working speed of any website is a very important factor which affects the experience of the users. Nobody likes waiting for long. That will not be very good to lose a visitor on your website just because you can’t offer him few more seconds’ faster speed. But, when it is about the web these some moments can cost a lot to the website. That is where a single page website design has the advantage as compared to the multi pages variants.
 
-
 ![Users’ experience of a Single Page Website](http://acodez.in/blog/wp-content/uploads/2015/10/single-page-website-user-experience.jpg)
 
 The single web pages load faster, and they have a very simple structure as compared to the conventional ones.
@@ -35,7 +34,7 @@ It is quite obvious that the single page websites aren’t a good choice for lar
 
 Obviously, the time for loading is longer and also the maintenance of the multi-page website takes much more effort.
 
-[http://acodez.in/16-reasons-why-your-website-is-running-slowly/](Also Read: 16 Reasons for Website Running Slow)
+[Also Read: 16 Reasons for Website Running Slow](http://acodez.in/16-reasons-why-your-website-is-running-slowly/)
 
 But, this does not mean that you would take the risk of sacrificing your successful and ready made website just because you wish to adopt the latest trend. Just think twice before taking a decision for rebuilding your website. It is quite a difficult task.
 
@@ -256,6 +255,5 @@ Do you want a single page website? Or do you want to convert your website into a
 **Whether you need a single page website or a website with multiple pages, we can develop one for you.**
 
 **Contact us today and get a free quote.**
-
 
 
