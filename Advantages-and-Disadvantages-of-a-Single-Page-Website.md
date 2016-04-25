@@ -1,4 +1,5 @@
 ![Advantages and Disadvantages of a Single Page Website](http://acodez.in/blog/wp-content/uploads/2015/10/single-page-website-advantages-and-disadvantages.png)
+
 Single Page Website as you know is the fancy name used to describe Parallax Websites.
 
 A lot of businesses and website designers are awed by the awesomeness of single page websites.
@@ -65,8 +66,8 @@ But, you need to be very careful, since it’s not recommended to construct a on
 The Parallax effect would also influence the functioning of the one-page website. So, there’s a dilemma whether the Parallax effect is required for making your one-page website look fancy, or it may be neglected, for relieving the mobile versions.
 
 Another very good reason which favors the choice of single page websites is mobile friendliness. Each and every person related to the design of the website or building the website recognizes well all the importance of a responsive web design.
+
 [Also Read: 6 Rules To Follow While Designing The Perfect Mobile Website](http://acodez.in/6-rules-follow-designing-perfect-mobile-website/)
-Also Read: 6 Rules To Follow While Designing The Perfect Mobile Website
 
 This thinking took the mobile devices to the similar level with the desktops or maybe even more, altered the priorities of the web designers as well as web developers, who started thinking in completely different directions.
 
@@ -105,7 +106,7 @@ Our primary intention is to satisfy users. The aesthetic feel and the experience
 
 In fact, when you have to click through pages, the process becomes too annoying. But when you are moving from top to bottom, it is more like an unending journey that you are going through.
 
-Also Read: 5 Neuroscience Tips to help you in customer acquisition
+[Also Read: 5 Neuroscience Tips to help you in customer acquisition](http://acodez.in/neuroscience-tips-customer-acquisition/)
 
 Rather than moving your eyes across each single word, you just have to keep on scrolling. You can even skip content that seems to be uninteresting.
 
