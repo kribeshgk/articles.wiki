@@ -1,7 +1,7 @@
 
 Things to consider before selling your home in 2016
 
-Are you planning to sell your apartment or flat or villas?
+Are you planning to sell your [apartment or flats or villas](http://www.tbpl.in/flats-apartments-villas-thrissur/)?
 
 What are you going to do to increase the value of your home so that the buyer is ready to pay a fair price rather than bargaining?
 
@@ -38,6 +38,8 @@ Unless you are on a tight budget, you can think of adding some extra decorations
 Check out whether the paint on or around your door is worn out. The brass on the doorknob needs to be examined.
 
 These are small things but tweaking them will give great value for your home.
+[Also Read: Things to Consider Before Buying An Apartment in Kerala](http://www.tbpl.in/buying-an-apartment-kerala/)
+Also Read: Things to Consider Before Buying An Apartment in Kerala
 
 If the paints are worn out, just get it painted so that it increases the appeal of your home.
 
@@ -71,6 +73,8 @@ There is all possibility that you will not get your investment back.
 The kitchen and bathrooms are considered to be those areas that need more of a maintenance and upgrade.
 
 Upgrading your kitchen and bathrooms will help to increase the market value of your home.
+
+[Also read: Advantages of Apartment Living](http://www.tbpl.in/advantages-of-apartment-living/)
 
 The kitchen cabinets, sink, and even the spacing will allure or ward off buyers.
 
