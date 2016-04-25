@@ -166,8 +166,7 @@ People love to read what lies below the fold.
 
 So, why not give something for them to read and enjoy below the fold?
 
-Read Next: Call-To-Action that works: Above or below the fold?
-
+[Read Next: Call-To-Action that works: Above or below the fold?](http://acodez.in/call-action-works-fold/)
 # #7. Fluidity in design:
 
 When it comes to designing multiple pages, as we have already discussed designers find nothing new to think out of the box.
