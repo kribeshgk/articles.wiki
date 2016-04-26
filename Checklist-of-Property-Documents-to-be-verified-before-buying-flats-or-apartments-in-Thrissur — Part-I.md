@@ -49,9 +49,7 @@ Again the Mutation Register Extracts is required to define the “Title of the l
 
 # 5. Joint Development Agreement
 
-This is actually an agreement that happens between the landowner and a builder indicating the original title of property ownership. Usually, the key aspect of a Joint Development Agreement is that the builder undertakes development activity on the land acquired from the landowner. There exists a joint development ratio that is agreed between the two parties depending upon the price of the land. In certain cases, the trend that is being witnessed in most of the areas in Thrissur is that the builder allocates a fixed number of flats or apartments to the land owner though there is no money flow between the two. In favor of this, the landowner agrees to part with his land and transfers the ownership of the land in the name of the builder. It is mandatory to produce the document at the time of the property purchase to prove the original ownership of the property as to whether it is with the 
-
- or the landowner.
+This is actually an agreement that happens between the landowner and a builder indicating the original title of property ownership. Usually, the key aspect of a Joint Development Agreement is that the builder undertakes development activity on the land acquired from the landowner. There exists a joint development ratio that is agreed between the two parties depending upon the price of the land. In certain cases, the trend that is being witnessed in most of the areas in Thrissur is that the builder allocates a fixed number of flats or apartments to the land owner though there is no money flow between the two. In favor of this, the landowner agrees to part with his land and transfers the ownership of the land in the name of the builder. It is mandatory to produce the document at the time of the property purchase to prove the original ownership of the property as to whether it is with the  or the landowner.
 
 # 6. General Power of Attorney
 
