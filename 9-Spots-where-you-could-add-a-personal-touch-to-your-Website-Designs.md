@@ -58,13 +58,13 @@ In the above paragraphs, we discussed what it feels like receiving a gift that i
 
 The same concept applies to content that reflects the effort of drawing with hands.
 
-Smashing Magazine cites the example of Balsamiq to prove the impact of handwriting at generating authenticity. The highlight is the mockup and wireframing tool that it offers that helps in generating the feel of using the basic pen-pencil paper sketches.
+[Smashing Magazine](https://www.smashingmagazine.com/2012/11/freehand-style-in-web-design/) cites the example of[ Balsamiq t](https://balsamiq.com/) to prove the impact of handwriting at generating authenticity. The highlight is the mockup and wireframing tool that it offers that helps in generating the feel of using the basic pen-pencil paper sketches.
 
-Also, the source-code editor Notepad ++‘s logo is noticeable. Anything that is handwritten lacks a kind of perfection and this imperfection is something that is easily recognizable.
+Also, the source-code editor[Notepad ++](https://notepad-plus-plus.org/)‘s logo is noticeable. Anything that is handwritten lacks a kind of perfection and this imperfection is something that is easily recognizable.
 
 The most important point is personality, hand-written content gives a feel that real people have been working on these.
 
-One of the best illustrations to describe personality is the MathBoard an app for kids available on iPad. It helps to enhance their skills in Math.
+One of the best illustrations to describe personality is the [ MathBoard](https://itunes.apple.com/us/app/mathboard/id373909837?mt=8&ls=1) an app for kids available on iPad. It helps to enhance their skills in Math.
 
 # #2. Content Presentation:
 
@@ -101,7 +101,7 @@ Remember those flowcharts we used to draw back in those school days?
 
 Even today we can recollect what these represented and what was the whole purpose of using flowcharts.
 
-If you wish to represent a demo of the original working model of your process, then you can use those grumpy bumpy workflows that you have done all by yourself without the help of any machines.
+If you wish to represent a demo of the original working model of your process, then you can use those grumpy bumpy [ workflows](http://aleksfaure.com/) that you have done all by yourself without the help of any machines.
 
 # #3. What users need?
 
@@ -121,7 +121,7 @@ There was a time when the people involved in the behind the scenes scenario of a
 
 But, quite recently there has been a considerable change to this age old tradition and businesses are posting their team and people involved in the business.
 
-Apart from showcasing the people who work in your team and provide the contact details to help people get in touch with your business, it is necessary that you also tell them who is the contact person.
+Apart from showcasing the people who work in your team and provide the con[ hand drawn icons](https://in.mobile.yahoo.com/?p=us)tact details to help people get in touch with your business, it is necessary that you also tell them who is the contact person.
 
 How do you let your people know that real faces exist behind the screens?
 
@@ -129,15 +129,15 @@ Let them know you are approachable:
 
 A study reveals that hand drawn elements can be used to convey that you are approachable. The kind of creativity that these elements exhibit will let people know that you are easy-going.
 
-If your website can create a positive aura even before your people can take a look at the rest of the website, then the rest of the job is done.
+If your website can create a positive aura even before your people can take a l[ exist behind the screens](http://knockinc.com./)ook at the rest of the website, then the rest of the job is done.
 
-Another fact is that it is not easy to generate hand-drawn elements. These represent creativity and passion something that associates to authenticity.
+Another fact is that it is not easy to generate hand-drawn elements. These represent [creativity](https://www.ipolecat.com/#home) and passion something that associates to authenticity.
 
 Only if you manage to generate trust will the magic happen and people will express an interest to know what you are trying to say.
 
 Handwriting, in fact, states that there are real people involved in the process. Photos or images can be deceiving.
 
-Who knows whether the people displayed in these pictures are working behind the screens?
+Who knows whether the people displayed in these pictures are working [behind the screens](http://grovemade.com/)?
 
 Just scribble down the names of your people in your handwriting right below their photos and this will generate unbelievably awesome results.
 
@@ -216,12 +216,12 @@ How far has it helped you to generate a positive response from your customers wh
 Share your thoughts, comment and suggestions with us.
 
 
-**Acodez IT Solutions supplies a range of web design and development services in India and across the globe.**
+**Acodez IT Solutions supplies a range of [web design and development services in India](http://acodez.in/) and across the globe.**
 
 **We implement the latest technologies and incorporate our ideas when designing a site or an app for our clients. This approach has helped us provide our clients with exactly what they want.**
 
-**We are also a acodez.co.indigital marketing solutions provider. Our team of inbound experts will help you to plan SEO strategies and more to help you take your business to the next level.**
+**We are also a acodez.co.in [digital marketing solutions](http://acodez.co.in/) provider. Our team of inbound experts will help you to plan SEO strategies and more to help you take your business to the next level.**
 
 **Do you want us to help you design a great website that will convert all your leads into customers?**
 
-**Then, contact us today and request for a free quote!**
+**Then, [contact us](http://acodez.in/conhttp://acodez.in/contact.htmltact.html) today and request for a free quote!**
