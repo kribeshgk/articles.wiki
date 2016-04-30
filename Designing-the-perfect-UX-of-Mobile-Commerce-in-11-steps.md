@@ -1,3 +1,6 @@
+
+![Designing the perfect UX of Mobile Commerce in 11 steps](http://acodez.in/blog/wp-content/uploads/2015/02/designing-the-perfect-ux-of-mobile-commerce-in-11-steps.png)
+
 Smart phones are now the coolest gadget in everybody’s hand and is being used for all those purposes a desktop computer or a laptop was used.
 
 This includes online shopping too. If we look at the graph of smartphones and e-commerce, both have [emerged as contemporaries](http://www.smartinsights.com/mobile-marketing/mobile-marketing-analytics/mobile-marketing-statistics/) and naturally go hand in hand.
