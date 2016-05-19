@@ -76,4 +76,4 @@ Share your thoughts with us...
 
 **We unveil a wide array of [Flats,apartments and villas in thrissur](http://www.tbpl.in/flats-apartments-villas-thrissur/) that showcase the latest facilities and amenities.**
 
-**![Contact us](http://www.tbpl.in/contact-us/) today and get your flat booked!**
+**[Contact us](http://www.tbpl.in/contact-us/) today and get your flat booked!**
