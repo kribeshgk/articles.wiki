@@ -74,6 +74,6 @@ Share your thoughts with us...
 
 **[TBPL ](http://www.tbpl.in/)or Thrissur Builders Private Limited need no introduction. We have been around for quite some time now, and we are today the people's preferred choice of _builders in Thrissur_.**
 
-**We unveil a wide array of flats and apartments that showcase the latest facilities and amenities.**
+**We unveil a wide array of [Flats,apartments and villas in thrissur](http://www.tbpl.in/flats-apartments-villas-thrissur/) that showcase the latest facilities and amenities.**
 
-**Contact us today and get your flat booked!**
+**![Contact us](http://www.tbpl.in/contact-us/) today and get your flat booked!**
