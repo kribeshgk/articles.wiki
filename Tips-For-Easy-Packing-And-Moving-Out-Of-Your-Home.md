@@ -1,6 +1,8 @@
 
 Are you planning to move out of your present home? Anyone who has gone through the process of home shifting will tell you it is not an easy ordeal. 
 
+Also Read: [Advantages of Apartment Living](http://www.tbpl.in/advantages-of-apartment-living/)
+
 In fact, it will stress you out both physically and emotionally.  Even weeny things like bidding a goodbye to your close friends and finding a best mover in the town could be hard.
 
 To help you with a smooth exit here are a few tips:
