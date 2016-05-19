@@ -68,6 +68,8 @@ It will help to save more space.
 
 Maintain a separate room for packing. A small room or some corner of your house can be utilized for packing. It will help you organize everything well so that things don't get mixed up.
 
+Also Read: [Things to Consider Before Buying An Apartment in Kerala](http://www.tbpl.in/buying-an-apartment-kerala/)
+
 Are you planning to move out of your present home? Where are you shifting?
 
 Or do you have plans to buy a new home? 
