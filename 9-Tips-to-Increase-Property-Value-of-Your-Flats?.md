@@ -1,3 +1,3 @@
 People keep on tweaking and researching on tips to make their flats, apartments, villas for sale in Thrissur beautiful. Do you feel there is something about your home that brings down its appeal?
 Most of the times people add a new room to make up for the appeal that their homes seem to lack. By doing this, they are committing a big mistake.
-The next time you feel like adding a new room, abandon the thought and instead renovate your home. If you are planning to buy your dream flats or apartments, then, this is what you need.
+The next time you feel like adding a new room, abandon the thought and instead renovate your home. If you are planning to buy your dream flats or apartments, then, this is what you need. http://goo.gl/c3KWwk
