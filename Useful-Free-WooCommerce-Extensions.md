@@ -1,0 +1,2 @@
+WooCommerce— the open source e-commerce plugin for WordPress has become hugely popular among retail giants. Around 171,000 online retail outlets have adopted this plugin to bring home more happy sales figures. It’s a tagline of “Sell Anything Beautifully” is fast catching on and there is no reason why you should not join the party. Take a look at some of the excellent free extensions that are available for WooCommerce which helps to enhance its usability manifold.
+check out the [Useful Free WooCommerce Extensions](http://acodez.in/free-woocommerce-extensions/)
