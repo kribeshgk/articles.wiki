@@ -8,7 +8,7 @@ Don't miss these high 10 backwaters in Kerala:
 
 Kuttanad is seen as a bewildering labyrinth of shimmering waterways made up of  rivers, lakes, canals and rivulets all lined with green tropical vegetation and preserves an array of lifestyles which are completely hidden by road. It also called “Kerala’s rice bowl” thanks towards the insightful paddies in the centre from the back waters. It is among the few places you'll visit where farming is completed below sea level.
 
-**** 2. Alleppey (Alappuzaha) backwaters****
+***2. Alleppey (Alappuzaha) backwaters***
 
 The “Venice from the  East” features prominently around the  tourist trail among the main centers for boat trips|using ferries to Kottayam and Quilon. Narrow, palm lined canals wind with the vast expanse of paddy fields and also the neat hamlets that dot each side from the canals could be a sight to behold.
 
